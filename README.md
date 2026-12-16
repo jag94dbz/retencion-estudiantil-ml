@@ -43,7 +43,7 @@ retencion-estudiantil-ml/
 ├── modelo_desercion.pkl
 ├── requirements.txt
 └── README.md
-Usa el código con precaución.
+
 
 💻 Ejecución Local
 
@@ -53,7 +53,7 @@ cd retencion-estudiantil-ml
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 streamlit run Dashboard.py
-Usa el código con precaución.
+
 
 💡 Acciones Recomendadas
 
