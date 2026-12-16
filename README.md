@@ -47,26 +47,26 @@ retencion-estudiantil-ml/
 ├── modelo_desercion.pkl      # Modelo entrenado listo para inferencia
 ├── requirements.txt          # Dependencias del entorno
 └── README.md                 # Documentación ejecutiva del proyecto
-Usa el código con precaución.
+
 
 🚀 Cómo Ejecutar el Proyecto Localmente
 
 1. Clonar el repositorio:bash
-git clone https://github.com/TU-USUARIO/retencion-estudiantil-ml.git
+git clone https://github.com/jag94dbz/retencion-estudiantil-ml.git
 cd retencion-estudiantil-ml
-Usa el código con precaución.
+
 2. Crear y activar entorno virtual:bash
 python3 -m venv .venv
 source .venv/bin/activate  # En Linux/Mac
-Usa el código con precaución.
+
 3. Instalar dependencias:bash
 pip install -r requirements.txt
-Usa el código con precaución.
+
 4. Ejecutar el flujo completo:bash
 python preparar_datos.py
 python entrenar_modelo.py
 streamlit run Dashboard.py
-Usa el código con precaución.
+
 
 💡 Recomendaciones Accionables para el Negocio
 
