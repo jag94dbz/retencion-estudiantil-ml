@@ -1,13 +1,14 @@
 markdown
 # 🎓 Analítica Predictiva de Deserción Estudiantil e Impacto Financiero
 
-[![Abrir App en Vivo](https://img.shields.io/badge/🚀_Ver_Dashboard_en_Vivo-Streamlit_Cloud-FF4B4B?style=for-the-badge)](https://TU-APP.streamlit.app)
+[![Abrir App en Vivo](https://img.shields.io/badge/🚀_Ver_Dashboard_en_Vivo-Streamlit_Cloud-FF4B4B?style=for-the-badge)](https://retencion-estudiantil-jago.streamlit.app/)
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikitlearn&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-App_Activa-success?logo=streamlit&logoColor=white)
 
 ## 🌐 Demostración Interactiva
-👉 **[Explora el simulador de riesgo en vivo aquí](https://TU-APP.streamlit.app)** (no requiere instalación).
+👉 **[Explora el simulador de riesgo en vivo aquí](https://retencion-estudiantil-jago.streamlit.app/)** (no requiere instalación).
 
 ---
 
